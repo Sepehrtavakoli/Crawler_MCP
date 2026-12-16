@@ -1,0 +1,15 @@
+[project]
+name = "crawler-mcp"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["mcp>=2.0,<3", "crawl4ai"]
+
+[project.scripts]
+crawler-mcp = "crawler_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/crawler_mcp"]
